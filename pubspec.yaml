@@ -1,0 +1,48 @@
+name: apk2
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  firebase_core: ^2.16.0
+  firebase_auth: ^4.10.1
+  cloud_firestore: ^4.17.5
+  cloud_functions: ^4.7.6
+
+  bloc: ^8.1.2
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+
+  user_repository:
+    path: packages/user_repository
+  book_repository:
+    path: packages/book_repository
+
+  intl: ^0.19.0 # Added intl package
+
+  cupertino_icons: ^1.0.8
+  scrollable_positioned_list: ^0.3.8 # Added scrollable_positioned_list
+  just_audio: ^0.9.36 # Audio playback
+  audio_session: ^0.1.25 # Configure audio focus for speech
+
+  supabase_flutter: ^2.5.0
+  image_picker: ^1.1.2
+  file_picker: ^8.0.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+

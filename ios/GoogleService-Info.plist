@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyDJ0rZ2NwtpfU2WhFBOsCUU1W38y25vr_4</string>
+	<key>GCM_SENDER_ID</key>
+	<string>650717466881</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.adventisthub</string>
+	<key>PROJECT_ID</key>
+	<string>adventist-hub-4e9bb</string>
+	<key>STORAGE_BUCKET</key>
+	<string>adventist-hub-4e9bb.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:650717466881:ios:6396ce74313cc5083e4b00</string>
+</dict>
+</plist>
